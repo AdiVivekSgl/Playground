@@ -12,6 +12,10 @@ Custom API scripts for ERPNext.
   configuration-driven engine that renders ERP documents into editable Google
   Docs from a Google Docs template. See its
   [README](playground/playground/google_docs/README.md) for setup and usage.
+- **Print Format → Editable Word / Excel** (`playground/playground/office_export/`):
+  **Word** / **Excel** buttons in the print view download any document as an
+  editable .docx / .xlsx rendered from the selected print format, letterhead and
+  language. See its [README](playground/playground/office_export/README.md).
 - **ERP Monthly Backup & Disaster Recovery** (`playground/playground/erp_backup/`):
   a scheduled/manual backup module that produces one verified, downloadable archive
   (database dump + files + CSV business-data exports + metadata), with secure

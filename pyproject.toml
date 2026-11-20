@@ -16,6 +16,10 @@ dependencies = [
     # RFQ Intake AI extraction (playground/playground/rfq_intake).
     #   bench pip install anthropic
     "anthropic",
+    # Print format -> editable Word export (playground/playground/office_export).
+    # openpyxl, beautifulsoup4 and Pillow already ship with Frappe.
+    #   bench pip install python-docx
+    "python-docx>=1.1.0",
 ]
 
 [build-system]

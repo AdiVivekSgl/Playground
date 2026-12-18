@@ -1,0 +1,18 @@
+[project]
+name = "rfq_intake"
+authors = [{ name = "Your Company" }]
+description = "Forward RFQs and quotations to a mailbox; get an email PDF, saved attachments and an AI-filled ERPNext Opportunity."
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    "anthropic",
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<17.0.0"
+erpnext = ">=15.0.0,<17.0.0"

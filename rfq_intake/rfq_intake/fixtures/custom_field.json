@@ -1,0 +1,102 @@
+[
+ {
+  "doctype": "Custom Field",
+  "name": "Opportunity-rfq_intake_section",
+  "dt": "Opportunity",
+  "module": "RFQ Intake",
+  "fieldname": "rfq_intake_section",
+  "fieldtype": "Section Break",
+  "label": "Email Intake",
+  "collapsible": 1,
+  "insert_after": "opportunity_amount"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Opportunity-rfq_type",
+  "dt": "Opportunity",
+  "module": "RFQ Intake",
+  "fieldname": "rfq_type",
+  "fieldtype": "Select",
+  "label": "Intake Type",
+  "options": "\nCustomer RFQ\nOur Quote",
+  "in_standard_filter": 1,
+  "insert_after": "rfq_intake_section"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Opportunity-needs_review",
+  "dt": "Opportunity",
+  "module": "RFQ Intake",
+  "fieldname": "needs_review",
+  "fieldtype": "Check",
+  "label": "Needs Review",
+  "in_list_view": 1,
+  "in_standard_filter": 1,
+  "insert_after": "rfq_type"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Opportunity-ai_confidence",
+  "dt": "Opportunity",
+  "module": "RFQ Intake",
+  "fieldname": "ai_confidence",
+  "fieldtype": "Percent",
+  "label": "AI Confidence",
+  "read_only": 1,
+  "insert_after": "needs_review"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Opportunity-our_reference",
+  "dt": "Opportunity",
+  "module": "RFQ Intake",
+  "fieldname": "our_reference",
+  "fieldtype": "Data",
+  "label": "RFQ / Quote Reference",
+  "in_standard_filter": 1,
+  "insert_after": "ai_confidence"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Opportunity-rfq_intake_col",
+  "dt": "Opportunity",
+  "module": "RFQ Intake",
+  "fieldname": "rfq_intake_col",
+  "fieldtype": "Column Break",
+  "insert_after": "our_reference"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Opportunity-ai_summary",
+  "dt": "Opportunity",
+  "module": "RFQ Intake",
+  "fieldname": "ai_summary",
+  "fieldtype": "Small Text",
+  "label": "AI Summary",
+  "insert_after": "rfq_intake_col"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Opportunity-source_communication",
+  "dt": "Opportunity",
+  "module": "RFQ Intake",
+  "fieldname": "source_communication",
+  "fieldtype": "Link",
+  "options": "Communication",
+  "label": "Source Email",
+  "read_only": 1,
+  "insert_after": "ai_summary"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Opportunity-source_fingerprint",
+  "dt": "Opportunity",
+  "module": "RFQ Intake",
+  "fieldname": "source_fingerprint",
+  "fieldtype": "Data",
+  "label": "Source Fingerprint",
+  "hidden": 1,
+  "search_index": 1,
+  "insert_after": "source_communication"
+ }
+]

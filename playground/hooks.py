@@ -239,6 +239,11 @@ doc_events = {
 	# dedup guard keeps it print-once even when both fire.
 	"Work Order": {
 		"on_update": "playground.playground.label_printing.on_work_order_update",
+		# Reason for Deviation is mandatory when frontec's "Is Repack" is checked, and
+		# every save that edits Required Items appends to the Changelog field (who,
+		# when, what). See playground.playground.work_order_repack.
+		"validate": "playground.playground.work_order_repack.validate_work_order",
+		"before_update_after_submit": "playground.playground.work_order_repack.before_update_after_submit",
 	},
 	"Stock Entry": {
 		# Production User guard: a user restricted to the "Production User" role
@@ -313,6 +318,9 @@ after_migrate = [
 	# Incoming FG Valuation from Mfg: Item method/rate, Company variance account and
 	# the Stock Entry audit fields (idempotent).
 	"playground.playground.fg_valuation.setup.setup_fg_valuation",
+	# Work Order: "Reason for Deviation" (mandatory when Is Repack is checked) and the
+	# read-only Required Items "Changelog" (idempotent).
+	"playground.playground.work_order_repack.setup_work_order_repack_fields",
 ]
 
 # WA-AKG WhatsApp integration: Log Settings prunes WhatsApp Query Log rows older
